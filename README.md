@@ -1,5 +1,10 @@
 # 🛡️ Sistema de Detección de Intrusos WiFi con ESP32 y Telegram
 
+![License](https://img.shields.io/badge/license-MIT-green)
+![Arduino](https://img.shields.io/badge/Arduino-C%2B%2B-00979D?logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-WiFi-E7352C?logo=espressif&logoColor=white)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
 Este proyecto usa un ESP32 para escanear dispositivos WiFi cercanos, identificar posibles intrusos desconocidos, y enviar alertas en tiempo real a través de Telegram. Perfecto para monitorear la seguridad de tu red doméstica o de oficina.
 
 ## 🚀 Funcionalidades
@@ -130,3 +135,9 @@ Puedes ajustar la sensibilidad modificando el umbral de RSSI:
 ```cpp
 const int RSSI_THRESHOLD = -80;
 ```
+
+---
+
+## Licencia
+
+Distribuido bajo licencia [MIT](LICENSE). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
